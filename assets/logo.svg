@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1412 logo">
+<rect width="240" height="240" rx="52" fill="#070d1f"/>
+<path d="M24 140 C 70 96, 110 176, 152 128 S 205 96, 222 112" fill="none" stroke="#60a5fa" stroke-width="9" stroke-linecap="round"/>
+<circle cx="40" cy="128" r="11" fill="#070d1f" stroke="#dbeafe" stroke-width="5"/>
+<circle cx="96" cy="140" r="13" fill="#60a5fa" stroke="#ffffff" stroke-width="5"/>
+<circle cx="154" cy="126" r="11" fill="#070d1f" stroke="#dbeafe" stroke-width="5"/>
+<circle cx="206" cy="106" r="14" fill="#93c5fd" stroke="#ffffff" stroke-width="5"/>
+<circle cx="58" cy="52" r="4" fill="#dbeafe"/><circle cx="186" cy="44" r="3" fill="#93c5fd"/>
+<circle cx="126" cy="66" r="3" fill="#ffffff"/><circle cx="216" cy="180" r="4" fill="#60a5fa"/>
+<text x="120" y="212" font-family="monospace" font-size="26" font-weight="700" fill="#eaf2ff" text-anchor="middle">1412</text>
+</svg>
